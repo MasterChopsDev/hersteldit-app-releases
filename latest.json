@@ -1,7 +1,7 @@
 {
-  "version": "1.3.18",
-  "versionCode": 23,
-  "apk": "https://github.com/MasterChopsDev/hersteldit-app-releases/releases/download/v1.3.18/Herstel-Dit-1.3.18.apk",
-  "notes": "1.3.18: Fingerprint unlock",
-  "published": "2026-12-15T07:38:37.916Z"
+  "version": "1.3.19",
+  "versionCode": 24,
+  "apk": "https://github.com/MasterChopsDev/hersteldit-app-releases/releases/download/v1.3.19/Herstel-Dit-1.3.19.apk",
+  "notes": "1.3.19: Pick a customer's saved appliances when adding a job",
+  "published": "2026-12-15T16:40:26.761Z"
 }
