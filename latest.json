@@ -1,7 +1,7 @@
 {
-  "version": "1.3.17",
-  "versionCode": 22,
-  "apk": "https://github.com/MasterChopsDev/hersteldit-app-releases/releases/download/v1.3.17/Herstel-Dit-1.3.17.apk",
-  "notes": "1.3.17: Optional Google review emails when completing jobs",
-  "published": "2026-12-13T17:31:43.046Z"
+  "version": "1.3.18",
+  "versionCode": 23,
+  "apk": "https://github.com/MasterChopsDev/hersteldit-app-releases/releases/download/v1.3.18/Herstel-Dit-1.3.18.apk",
+  "notes": "1.3.18: Fingerprint unlock",
+  "published": "2026-12-15T07:38:37.916Z"
 }
