@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/MasterChopsDev/hersteldit-app-releases/raw/main/windows/Herstel-Dit-Setup-1.0.1.exe",
-  "sha256": "8da8228e528e6971fe85c0c3a9974d80e8970a700fb09ac14e5fc47d92ba643d",
-  "size": 24350594,
-  "notes": "Adds in-app updates, the app's own title bar, an Overview with jobs done, income, expenses and profit, and charts.",
-  "published": "2026-12-29T18:37:55+00:00"
+  "version": "1.0.2",
+  "url": "https://github.com/MasterChopsDev/hersteldit-app-releases/raw/main/windows/Herstel-Dit-Setup-1.0.2.exe",
+  "sha256": "d54005a2fefd94506be4393c9b4c1c2931ec207508dab6512d4a74700eb2641d",
+  "size": 24350524,
+  "notes": "New My route screen with the stops you sent to your phone route, and the window buttons no longer sit on top of an open card.",
+  "published": "2026-12-29T19:09:34+00:00"
 }
