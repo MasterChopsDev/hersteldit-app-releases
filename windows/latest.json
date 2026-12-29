@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "url": "https://github.com/MasterChopsDev/hersteldit-app-releases/raw/main/windows/Herstel-Dit-Setup-1.0.1.exe",
+  "sha256": "8da8228e528e6971fe85c0c3a9974d80e8970a700fb09ac14e5fc47d92ba643d",
+  "size": 24350594,
+  "notes": "Adds in-app updates, the app's own title bar, an Overview with jobs done, income, expenses and profit, and charts.",
+  "published": "2026-12-29T18:37:55+00:00"
+}
